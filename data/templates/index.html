@@ -1,0 +1,848 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+	{% load pwa %}
+	{% progressive_web_app_meta %}
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<!-- bootstrap css -->
+		<link rel="stylesheet" href="{% static 'css/bootstrap.css' %}"/>
+		<link rel="stylesheet" href="{% static 'css/main.css' %}"/>
+		<!-- Poppins font -->
+		<link href='https://fonts.googleapis.com/css?family=Poppins' rel='stylesheet'>
+		<!-- Days font -->
+		<link href='https://fonts.googleapis.com/css2?family=Days+One' rel='stylesheet'>
+
+    <!-- Fonts and icons -->
+    <!-- <link href="https://use.fontawesome.com/releases/v5.6.3/css/all.css" rel="stylesheet">
+    <link href="http://fonts.googleapis.com/css?family=Roboto:400,700,300" rel="stylesheet" type="text/css"> -->
+    <!-- table -->
+			
+
+	</head>
+	<body>
+		<!-- header -->
+		<div class="container-fluid" style="margin-bottom: 10%;">
+			<section>
+				<div class="row">
+					<div class="header-bg col-12"> 
+					<div class="row">
+						<div class="col-md-8">
+							<img src="{% static 'svg/Logo-Roshan.svg' %}" style="height: auto;width: 10%; margin-top: 2%;margin-left: 5%;">
+						</div>
+						<div class="col-md-7" style="margin: auto;">
+							<p class="text-light" style="font-size: 70px;margin-bottom: -10px;">Wind and Wave forecast</p>
+							<span class="text-light" style="font-size: 35px;">for Location: </span>	
+							<span style="color:#7DA0FA;font-size: 35px;font-weight: bold;">BUSHEHR</span>
+							<div style="color:#ADBBD5;margin-top: 20px;font-size: 19px;">
+								<li>Lat: 28 ° 57.600' N &nbsp;&nbsp;Lon: 50° 44.280' E &nbsp;&nbsp;Northing: 3203582 m N  &nbsp;&nbsp;Easting: 474471 m E</li>
+								<li>Forecast start date: 0030Z16-Jan-2023  Forecast end date: 0030Z21-jan-2023</li>
+								<li>Forecast window: 5 days</li>
+								<li>From <span style="font-weight: bold;color: #fff;">Monday 00:30 IRDT </span>to <span style="font-weight: bold;color: #fff;">Monday 12:30 IRDT</span> &nbsp;&nbsp; UTM Zone: 39 R </li>
+							</div>
+						</div>
+						<div class="col-12" style="display: flex;align-items: center;justify-content: center;">
+							<img class="persian-gulf-svg img-fluid"src="{% static 'svg/PersianGulf.svg' %}"> 
+							<a href="#" class="intro-banner-vdo-play-btn pinkBg" target="_blank">
+								<i class="glyphicon glyphicon-play whiteText" aria-hidden="true"></i>
+								<span class="ripple pinkBg"></span>
+								<span class="ripple pinkBg"></span>
+								<span class="ripple pinkBg"></span>
+							</a>
+						</div>
+					</div>	
+				</div>		
+			</section>
+		</div>	
+		<!-- Squall -->
+		<div class="container-fluid" style="margin-bottom: 10%;">
+			<div class="row">
+				<!-- <section> -->
+					<div class="col-md-6">
+						<!-- <img src="{% static 'svg/circle-warning.svg' %}" style="height: 50px;width: auto;"> -->
+						<div class="row">
+							<img src="{% static 'svg/circle-warning.svg' %}" style="height: 50px;width: auto;margin-left: 50px;">
+							<span style="font-size: 45px;margin-left: 30px; color:#FC5100;font-weight: bold">Orange&nbsp;</span>
+							<span style="font-size: 45px;font-weight: bold">Condition Squall</span>
+						</div>
+					</div>
+					<div class="col-12 squall-bgcolor">
+						<div class="row">
+							<div class="col-md-6" style="display: flex;align-items: center;justify-content: center;">
+								<p class="text-light" style="font-size: 30px;text-align: justify;margin-left: 20px;">
+									<span>On April 17th 2024, we will experience an unexpected storm in the </span><span style="font-weight: bold;"> Bushehr </span> area of the Persian Gulf. 
+									The maximum wind speed (temporary) may exceed 20 and 24 knots at the elevations of 10m and 50m above the water surface, respectively between 16:00 to 19:00 Local time.
+								</p>
+							</div>
+							<div class="col-md-6">
+								<div class="bg-white rounded squall-pic-bg">
+									<img class="rounded squall-pic img-fluid" src="{% static 'squall/squall_pic.jpg' %}">
+								</div>
+								<div class="quick-squall-txt">		
+									<div class="squall-information  text-light" style="width: 500px;height: auto;margin-bottom: 10px;">
+										<div class="row">
+											<img src="{% static 'svg/calendar2.svg' %}" style="height: 35px;width: auto;margin-right: 10px;">
+											<p style="text-align: center;">Friday 04/17/2024</p>
+										</div>
+									</div>
+									<div class="squall-information  text-light" style="width: 500px;height: auto;margin-bottom: 20px;">
+										<div class="row" style="display: flex; align-items: center;">
+											<img src="{% static 'svg/clock-199.svg' %}" style="height: 30px;width: auto; margin-right: 10px;">
+											<p style="margin: 0;"> 16:00 to 19:00 GST</p>
+										</div>
+									</div>
+									<div class="squall-information  text-light" style="width: 500px;height: auto;">
+										<div class="row">
+											<img src="{% static 'svg/Warning.svg' %}" style="height: 35px;width: auto; margin-right: 10px;">
+											<p>Wind Gust may exceed 24kts
+												Wave Height up to 1-3ft above forecasted
+											</p>
+										</div>
+									</div>
+								</div>	
+							</div>
+						</div>
+					</div>  
+				<!-- </section> -->
+			</div>	
+		</div>	
+		<!-- Persian Gulf Imagery -->
+		<div class="container-fluid" style="margin-bottom: 10%;">
+			<section>
+			
+				<div class="col-12">
+					<div class="row">
+						<div class="col-md-5">
+							<div>
+								<img src="{% static 'persian-gulf/MET8_RGB.jpg' %}" style="width: 100%;height: auto;" class="shadow-box img-fluid">
+							</div>
+						</div>
+						<div class="col-md-7">
+							<div class="scroll-container">
+								<div class=" quick-forecast shadow-box">
+									<!-- <div class="col-12"> -->
+										<div class="col-12"><img class="imagery-svg"src="{% static 'svg/979797-SVG/wind.svg' %}"style="margin-bottom:10px;margin-top:30px"></div>
+										<div class="col-12" style="font-size: 24px;margin-bottom: 40px;">Max Wind Speed</div>
+										<div class="col-12" style="color: #6B636B ;font-size: 20px;">WS10</div>
+										<div class="col-12" style="color: #7978E9 ; font-size: 40px;">7</div>
+										<div class="col-12" style="color: #818B92  ;font-size: 20px;">kts</div>
+									<!-- </div>	 -->
+								</div>
+								<div class=" quick-forecast shadow-box">
+									<!-- <div class="col-12"> -->
+										<div class="col-12"><img class="imagery-svg"src="{% static 'svg/979797-SVG/wave-height.svg' %}"></div>
+										<div class="col-12" style="font-size: 24px;">Max significant <br>wave height</div>
+										<div class="col-12" style="color: #6B636B ;font-size: 20px;">HS</div>
+										<div class="col-12" style="color: #7978E9 ; font-size: 40px;">1.5</div>
+										<div class="col-12" style="color: #818B92  ;font-size: 20px;">ft</div>
+									<!-- </div> -->
+								</div>
+								<div class=" quick-forecast shadow-box" >
+									<!-- <div class="col-12"> -->
+										<div class="col-12"><img class="imagery-svg"src="{% static 'svg/979797-SVG/sunset.svg' %}"style="margin-top:20px;margin-bottom:5px"></div>
+										<div class="col-12" style="font-size: 24px;margin-bottom: 65px;">sunset</div>
+										<div class="col-12" style="color: #7978E9 ; font-size: 40px;">07:02</div>
+										<div class="col-12" style="color: #818B92  ;font-size: 20px;">IRDT</div>
+									<!-- </div> -->
+								</div>
+								<div class=" quick-forecast shadow-box">
+									<!-- <div class="col-12"> -->
+										<div class="col-12"><img class="imagery-svg"src="{% static 'svg/979797-SVG/sunrise.svg' %}"style="margin-top:20px;margin-bottom:15px"></div>
+										<div class="col-12" style="font-size: 24px;margin-bottom: 65px;">sunrise</div>
+										<div class="col-12" style="color: #7978E9 ; font-size: 40px;">17:32</div>
+										<div class="col-12" style="color: #818B92  ;font-size: 20px;">IRDT</div>
+									<!-- </div> -->
+								</div>
+								<div class=" quick-forecast shadow-box">
+									<!-- <div class="col-12"> -->
+										<div class="col-12"><img class="imagery-vertical-svg"src="{% static 'svg/979797-SVG/maxtemp.svg' %}"style="margin-top:17px;"></div>
+										<div class="col-12" style="font-size: 24px;margin-bottom: 40px;">Max Temperature</div>
+										<div class="col-12" style="color: #6B636B ;font-size: 20px;">T2</div>
+										<div class="col-12" style="color: #7978E9 ; font-size: 40px;">20</div>
+										<div class="col-12" style="color: #818B92  ;font-size: 20px;">°C</div>
+									<!-- </div> -->
+								</div>
+								<div class=" quick-forecast shadow-box">
+									<!-- <div class="col-12"> -->
+										<div class="col-12"><img class="imagery-vertical-svg"src="{% static 'svg/979797-SVG/mintemp.svg' %}"style="margin-top:17px;"></div>
+										<div class="col-12" style="font-size: 24px;margin-bottom: 40px;">Min Temperature</div>
+										<div class="col-12" style="color: #6B636B ;font-size: 20px;">T2</div>
+										<div class="col-12" style="color: #7978E9 ; font-size: 40px;">19</div>
+										<div class="col-12" style="color: #818B92  ;font-size: 20px;">°C</div>
+									<!-- </div> -->
+								</div>
+								<div class=" quick-forecast shadow-box">
+									<!-- <div class="col-12"> -->
+										<div class="col-12"><img class="imagery-svg"src="{% static 'svg/979797-SVG/visibility.svg' %}"style="margin-top:20px;"></div>
+										<div class="col-12" style="font-size: 24px;margin-bottom: 40px;">Min Visibility</div>
+										<div class="col-12" style="color: #6B636B ;font-size: 20px;">Vis</div>
+										<div class="col-12" style="color: #7978E9 ; font-size: 40px;">10</div>
+										<div class="col-12" style="color: #818B92  ;font-size: 20px;">km</div>
+									<!-- </div> -->
+								</div>
+								<div class="quick-forecast shadow-box">
+									<!-- <div class="col-12"> -->
+										<div class="col-12"><img class="imagery-svg"src="{% static 'svg/979797-SVG/wind-gust.svg' %}"style="margin-top:20px;"></div>
+										<div class="col-12" style="font-size: 24px;margin-bottom: 40px;">Wind Gust Warning</div>
+										<div class="col-12" style="color: #6B636B ;font-size: 20px;">wind gust over</div>
+										<div class="col-12" style="color: #7978E9 ; font-size: 40px;">25</div>
+										<div class="col-12" style="color: #818B92  ;font-size: 20px;">kts</div>
+									<!-- </div>  -->
+								</div>
+							</div>	
+							
+							<div class="scroll-btns">
+								<img src="{% static 'infosvg/left-arrow.svg' %}" id="scroll-left">
+								<div class="scrolldot"></div>
+								<div class="scrolldot"></div>
+								<div class="scrolldot"></div>
+								<img src="{% static 'infosvg/right-arrow.svg' %}" id="scroll-right">
+							</div>
+							<div class="col-12" style="margin-top: 100px;">
+								<p style="font-size: 50px;color: #33359E;font-weight: bold;margin-bottom: 0.5px;">REAL-TIME imagery</p>
+								<p style="font-size: 30px;color: #33359E;">Middle East</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+		</div>	
+		<!-- Table -->
+		 
+		<div class="container-fluid" style="margin-bottom: 5%;">
+			<div class="row">
+				<div class="col-12 Table-bgcolor">
+					<div class="row" style="display: flex;align-items: center;justify-content: center;margin-top: 100px;">
+						<section class="widget"  style="margin-bottom: 70px;">
+							<header>
+								<h5 >
+									Bushehr's <span class="fw-semi-bold">Information</span>
+								</h5>
+								<div  id="navContainer" class="widget-controls mt-2 nav">
+								
+								</div>
+							</header>
+							<div class="widget-body">
+								<table class="table" id="someTable">
+									<thead>
+										<tr>
+											<!-- <th class="d-none d-md-table-cell">Day Date Time<br><br><br></th>
+											<th>Confi<br><br><br></th>
+											<th>Wind<br>Dir<br><br></th>
+											<th class="d-none d-md-table-cell">Wind<br>Dir<br>(deg)</th>
+											<th class="d-none d-md-table-cell">WS10m<br>Speed<br>(kt)</th>
+											<th class="d-none d-md-table-cell">WS10m<br>Gust<br>(kt)</th>
+											<th class="d-none d-md-table-cell">WS50m<br>Speed<br>(kt)</th>
+											<th class="d-none d-md-table-cell">WS50m<br>Gust<br>(kt)</th>
+											<th>Hs<br><br>(ft)<br></th>
+											<th>Hmax<br><br>(ft)<br></th>
+											<th>Tp<br><br>(s)<br></th>
+											<th>Tz<br><br>(s)<br></th>
+											<th>Wave<br>Dir<br><br></th>
+											<th class="d-none d-md-table-cell">Swell<br>H<br>(ft)</th>
+											<th class="d-none d-md-table-cell">Swell<br>T<br>(s)</th>
+											<th>Swell<br>Dir<br><br></th>
+											<th class="d-none d-md-table-cell">Temp<br>2m<br>(c)</th>
+											<th>Vis<br><br>(km)<br></th> -->
+											<th class="d-none d-md-table-cell">
+												<span class="first">Day Date Time</span>
+												<br>
+												<br>
+												<br>
+											</th>
+											<th>
+												<span class="first">Confi</span>
+												<br><br><br>
+											</th>
+											<th>
+												<span class="first">Wind</span>
+												<br>
+												<span class="second">Dir</span>
+												<br><br>
+											</th>
+											<th class="d-none d-md-table-cell">
+												<span class="first">Wind</span>
+												<br>
+												<span class="second">dir</span>
+												<br>
+												<span class="third">(deg)</span>
+											</th>
+											<th class="d-none d-md-table-cell">
+												<span class="first">WS10m</span>
+												<br>
+												<span class="second">Speed</span>
+												<br>
+												<span class="third">(kt)</span>
+											</th>
+											<th class="d-none d-md-table-cell">
+												<span class="first">WS10m</span>
+												<br>
+												<span class="second">Gust</span>
+												<br>
+												<span class="third">(kt)</span>
+											</th>
+											<th class="d-none d-md-table-cell">
+												<span class="first">WS50m</span>
+												<br>
+												<span class="second">Speed</span>
+												<br>
+												<span class="third">(kt)</span>
+											</th>
+											<th class="d-none d-md-table-cell">
+												<span class="first">WS50m</span>
+												<br>
+												<span class="second">Gust</span>
+												<br>
+												<span class="third">(kt)</span>
+											</th>
+											<th>
+												<span class="first">Hs</span>
+												<br>
+												<br>
+												<span class="third">(ft)</span>
+												<br>
+											</th>
+											<th>
+												<span class="first">Hmax</span>
+												<br><br>
+												<span class="third">(ft)</span>
+												<br>
+											</th>
+											<th>
+												<span class="first">Tp</span>
+												<br><br>
+												<span class="third">(s)</span>
+												<br>
+											</th>
+											<th>
+												<span class="first">Tz</span>
+												<br><br>
+												<span class="third">(s)</span>
+												<br>
+											</th>
+											<th>
+												<span class="first">Wave</span>
+												<br>
+												<span class="second">Dir</span>
+												<br><br>
+											</th>
+											<th class="d-none d-md-table-cell">
+												<span class="first">Swell</span>
+												<br>
+												<span class="second">H</span>
+												<br>
+												<span class="third">(ft)</span>
+											</th>
+											<th class="d-none d-md-table-cell">
+												<span class="first">Swell</span>
+												<br>
+												<span class="second">T</span>
+												<br>
+												<span class="third">(s)</span>
+											</th>
+											<th>
+												<span class="first">Swell</span>
+												<br>
+												<span class="second">Dir</span>
+												<br><br>
+											</th>
+											<th class="d-none d-md-table-cell">
+												<span class="first">Temp</span>
+												<br>
+												<span class="second">2m</span>
+												<br>
+												<span class="third">(c)</span>
+											</th>
+											<th>
+												<span class="first">Vis</span>
+												<br><br>
+												<span class="third">(km)</span>
+												<br>
+											</th>
+
+
+
+
+
+
+
+
+
+											<th></th>
+										</tr>
+									</thead>
+									<tbody>
+										<tr>
+											<td class="d-none d-md-table-cell">Mon 16-Jan 0030</td>
+										
+											<td class="d-none d-md-table-cell"><img src="{% static 'infosvg/Green-Dot.svg' %}" style="width: 17px;height: auto;"></td>
+										
+											<td class="d-none d-md-table-cell">SE</td>
+										
+											<td class="d-none d-md-table-cell">138</td>
+									
+											<td class="d-none d-md-table-cell">7</td>
+									
+											<td class="d-none d-md-table-cell">10</td>
+											<td class="d-none d-md-table-cell">8</td>
+											<td class="d-none d-md-table-cell">12</td>
+
+											<td class="d-none d-md-table-cell">1.5</td>
+									
+											<td class="d-none d-md-table-cell">2.6</td>
+											<td class="d-none d-md-table-cell">4</td>
+											<td class="d-none d-md-table-cell">4</td>
+											<td class="d-none d-md-table-cell">SSW</td>
+
+											<td class="d-none d-md-table-cell">1.3</td>
+											<td class="d-none d-md-table-cell">4</td>
+											<td class="d-none d-md-table-cell">SSW</td>
+											<td class="d-none d-md-table-cell">20</td>
+											<td class="d-none d-md-table-cell">10</td>
+											
+
+											
+										</tr>	
+										<tr>
+											<td class="d-none d-md-table-cell">Mon 16-Jan 0030</td>
+										
+											<td class="d-none d-md-table-cell"><img src="{% static 'infosvg/Green-Dot.svg' %}"  style="width: 17px;height: auto;"></td>
+										
+											<td class="d-none d-md-table-cell">SE</td>
+										
+											<td class="d-none d-md-table-cell">138</td>
+									
+											<td class="d-none d-md-table-cell">7</td>
+									
+											<td class="d-none d-md-table-cell">10</td>
+											<td class="d-none d-md-table-cell">8</td>
+											<td class="d-none d-md-table-cell">12</td>
+
+											<td class="d-none d-md-table-cell">1.5</td>
+									
+											<td class="d-none d-md-table-cell">2.6</td>
+											<td class="d-none d-md-table-cell">4</td>
+											<td class="d-none d-md-table-cell">4</td>
+											<td class="d-none d-md-table-cell">SSW</td>
+
+											<td class="d-none d-md-table-cell">1.3</td>
+											<td class="d-none d-md-table-cell">4</td>
+											<td class="d-none d-md-table-cell">SSW</td>
+											<td class="d-none d-md-table-cell">20</td>
+											<td class="d-none d-md-table-cell">10</td>
+											
+
+											
+										</tr>
+										<tr>
+											<td class="d-none d-md-table-cell">Mon 16-Jan 0030</td>
+										
+											<td class="d-none d-md-table-cell"><img src="{% static 'infosvg/Green-Dot.svg' %}"  style="width: 17px;height: auto;"></td>
+										
+											<td class="d-none d-md-table-cell">SE</td>
+										
+											<td class="d-none d-md-table-cell">138</td>
+									
+											<td class="d-none d-md-table-cell">7</td>
+									
+											<td class="d-none d-md-table-cell">10</td>
+											<td class="d-none d-md-table-cell">8</td>
+											<td class="d-none d-md-table-cell">12</td>
+
+											<td class="d-none d-md-table-cell">1.5</td>
+									
+											<td class="d-none d-md-table-cell">2.6</td>
+											<td class="d-none d-md-table-cell">4</td>
+											<td class="d-none d-md-table-cell">4</td>
+											<td class="d-none d-md-table-cell">SSW</td>
+
+											<td class="d-none d-md-table-cell">1.3</td>
+											<td class="d-none d-md-table-cell">4</td>
+											<td class="d-none d-md-table-cell">SSW</td>
+											<td class="d-none d-md-table-cell">20</td>
+											<td class="d-none d-md-table-cell">10</td>
+											
+
+											
+										</tr>
+										<tr>
+											<td class="d-none d-md-table-cell">Mon 16-Jan 0030</td>
+										
+											<td class="d-none d-md-table-cell"><img src="{% static 'infosvg/Green-Dot.svg' %}"  style="width: 17px;height: auto;"></td>
+										
+											<td class="d-none d-md-table-cell">SE</td>
+										
+											<td class="d-none d-md-table-cell">138</td>
+									
+											<td class="d-none d-md-table-cell">7</td>
+									
+											<td class="d-none d-md-table-cell">10</td>
+											<td class="d-none d-md-table-cell">8</td>
+											<td class="d-none d-md-table-cell">12</td>
+
+											<td class="d-none d-md-table-cell">1.5</td>
+									
+											<td class="d-none d-md-table-cell">2.6</td>
+											<td class="d-none d-md-table-cell">4</td>
+											<td class="d-none d-md-table-cell">4</td>
+											<td class="d-none d-md-table-cell">SSW</td>
+
+											<td class="d-none d-md-table-cell">1.3</td>
+											<td class="d-none d-md-table-cell">4</td>
+											<td class="d-none d-md-table-cell">SSW</td>
+											<td class="d-none d-md-table-cell">20</td>
+											<td class="d-none d-md-table-cell">10</td>
+											
+
+											
+										</tr>
+										<tr>
+											<td class="d-none d-md-table-cell">Mon 16-Jan 0030</td>
+										
+											<td class="d-none d-md-table-cell"><img src="{% static 'infosvg/Green-Dot.svg' %}"   style="width: 17px;height: auto;"></td>
+										
+											<td class="d-none d-md-table-cell">SE</td>
+										
+											<td class="d-none d-md-table-cell">138</td>
+									
+											<td class="d-none d-md-table-cell">7</td>
+									
+											<td class="d-none d-md-table-cell">10</td>
+											<td class="d-none d-md-table-cell">8</td>
+											<td class="d-none d-md-table-cell">12</td>
+
+											<td class="d-none d-md-table-cell">1.5</td>
+									
+											<td class="d-none d-md-table-cell">2.6</td>
+											<td class="d-none d-md-table-cell">4</td>
+											<td class="d-none d-md-table-cell">4</td>
+											<td class="d-none d-md-table-cell">SSW</td>
+
+											<td class="d-none d-md-table-cell">1.3</td>
+											<td class="d-none d-md-table-cell">4</td>
+											<td class="d-none d-md-table-cell">SSW</td>
+											<td class="d-none d-md-table-cell">20</td>
+											<td class="d-none d-md-table-cell">10</td>
+											
+
+											
+										</tr>
+										<tr>
+											<td class="d-none d-md-table-cell">Mon 16-Jan 0030</td>
+										
+											<td class="d-none d-md-table-cell"><img src="{% static 'infosvg/Yellow-Dot.svg' %}"  style="width: 17px;height: auto;"></td>
+										
+											<td class="d-none d-md-table-cell">SE</td>
+										
+											<td class="d-none d-md-table-cell">138</td>
+									
+											<td class="d-none d-md-table-cell">7</td>
+									
+											<td class="d-none d-md-table-cell">10</td>
+											<td class="d-none d-md-table-cell">8</td>
+											<td class="d-none d-md-table-cell">12</td>
+
+											<td class="d-none d-md-table-cell">1.5</td>
+									
+											<td class="d-none d-md-table-cell">2.6</td>
+											<td class="d-none d-md-table-cell">4</td>
+											<td class="d-none d-md-table-cell">4</td>
+											<td class="d-none d-md-table-cell">SSW</td>
+
+											<td class="d-none d-md-table-cell">1.3</td>
+											<td class="d-none d-md-table-cell">4</td>
+											<td class="d-none d-md-table-cell">SSW</td>
+											<td class="d-none d-md-table-cell">20</td>
+											<td class="d-none d-md-table-cell">10</td>
+											
+
+											
+										</tr>
+										<tr>
+											<td class="d-none d-md-table-cell">Mon 16-Jan 0030</td>
+										
+											<td class="d-none d-md-table-cell"><img src="{% static 'infosvg/Yellow-Dot.svg' %}"  style="width: 17px;height: auto;"></td>
+										
+											<td class="d-none d-md-table-cell">SE</td>
+										
+											<td class="d-none d-md-table-cell">138</td>
+									
+											<td class="d-none d-md-table-cell">7</td>
+									
+											<td class="d-none d-md-table-cell">10</td>
+											<td class="d-none d-md-table-cell">8</td>
+											<td class="d-none d-md-table-cell">12</td>
+
+											<td class="d-none d-md-table-cell">1.5</td>
+									
+											<td class="d-none d-md-table-cell">2.6</td>
+											<td class="d-none d-md-table-cell">4</td>
+											<td class="d-none d-md-table-cell">4</td>
+											<td class="d-none d-md-table-cell">SSW</td>
+
+											<td class="d-none d-md-table-cell">1.3</td>
+											<td class="d-none d-md-table-cell">4</td>
+											<td class="d-none d-md-table-cell">SSW</td>
+											<td class="d-none d-md-table-cell">20</td>
+											<td class="d-none d-md-table-cell">10</td>
+											
+
+											
+										</tr>
+										<tr>
+											<td class="d-none d-md-table-cell">Mon 16-Jan 0030</td>
+										
+											<td class="d-none d-md-table-cell"><img src="{% static 'infosvg/Yellow-Dot.svg' %}"  style="width: 17px;height: auto;"></td>
+										
+											<td class="d-none d-md-table-cell">SE</td>
+										
+											<td class="d-none d-md-table-cell">138</td>
+									
+											<td class="d-none d-md-table-cell">7</td>
+									
+											<td class="d-none d-md-table-cell">10</td>
+											<td class="d-none d-md-table-cell">8</td>
+											<td class="d-none d-md-table-cell">12</td>
+
+											<td class="d-none d-md-table-cell">1.5</td>
+									
+											<td class="d-none d-md-table-cell">2.6</td>
+											<td class="d-none d-md-table-cell">4</td>
+											<td class="d-none d-md-table-cell">4</td>
+											<td class="d-none d-md-table-cell">SSW</td>
+
+											<td class="d-none d-md-table-cell">1.3</td>
+											<td class="d-none d-md-table-cell">4</td>
+											<td class="d-none d-md-table-cell">SSW</td>
+											<td class="d-none d-md-table-cell">20</td>
+											<td class="d-none d-md-table-cell">10</td>
+											
+
+											
+										</tr>
+										<tr>
+											<td class="d-none d-md-table-cell">Mon 16-Jan 0030</td>
+										
+											<td class="d-none d-md-table-cell"><img src="{% static 'infosvg/Red-Dot.svg' %}"  style="width: 17px;height: auto;"></td>
+										
+											<td class="d-none d-md-table-cell">SE</td>
+										
+											<td class="d-none d-md-table-cell">138</td>
+									
+											<td class="d-none d-md-table-cell">7</td>
+									
+											<td class="d-none d-md-table-cell">10</td>
+											<td class="d-none d-md-table-cell">8</td>
+											<td class="d-none d-md-table-cell">12</td>
+
+											<td class="d-none d-md-table-cell">1.5</td>
+									
+											<td class="d-none d-md-table-cell">2.6</td>
+											<td class="d-none d-md-table-cell">4</td>
+											<td class="d-none d-md-table-cell">4</td>
+											<td class="d-none d-md-table-cell">SSW</td>
+
+											<td class="d-none d-md-table-cell">1.3</td>
+											<td class="d-none d-md-table-cell">4</td>
+											<td class="d-none d-md-table-cell">SSW</td>
+											<td class="d-none d-md-table-cell">20</td>
+											<td class="d-none d-md-table-cell">10</td>
+											
+
+											
+										</tr>
+										<tr>
+											<td class="d-none d-md-table-cell">Mon 16-Jan 0030</td>
+										
+											<td class="d-none d-md-table-cell"><img src="{% static 'infosvg/Red-Dot.svg' %}"  style="width: 17px;height: auto;"></td>
+										
+											<td class="d-none d-md-table-cell">SE</td>
+										
+											<td class="d-none d-md-table-cell">138</td>
+									
+											<td class="d-none d-md-table-cell">7</td>
+									
+											<td class="d-none d-md-table-cell">10</td>
+											<td class="d-none d-md-table-cell">8</td>
+											<td class="d-none d-md-table-cell">12</td>
+
+											<td class="d-none d-md-table-cell">1.5</td>
+									
+											<td class="d-none d-md-table-cell">2.6</td>
+											<td class="d-none d-md-table-cell">4</td>
+											<td class="d-none d-md-table-cell">4</td>
+											<td class="d-none d-md-table-cell">SSW</td>
+
+											<td class="d-none d-md-table-cell">1.3</td>
+											<td class="d-none d-md-table-cell">4</td>
+											<td class="d-none d-md-table-cell">SSW</td>
+											<td class="d-none d-md-table-cell">20</td>
+											<td class="d-none d-md-table-cell">10</td>
+											
+
+											
+										</tr>
+										
+				
+								</table>
+								
+							</div>
+						</section>
+						<!-- chart -->
+						<section class="widget"  style="margin-bottom: 70px;">
+							<div class="widget-body">
+								<div class="radio-buttons-container">
+									<div class="radio-button">
+									  <input name="radio-group" id="windChart" class="radio-button__input" type="radio" checked>
+									  <label for="windChart" class="radio-button__label">
+										<span class="radio-button__custom"></span>
+										Wind chart
+									  </label>
+									</div>
+									<div class="radio-button">
+									  <input name="radio-group" id="waveChart" class="radio-button__input" type="radio">
+									  <label for="waveChart" class="radio-button__label">
+										<span class="radio-button__custom"></span>
+										Wave chart
+									  </label>
+									</div>
+								</div>
+								<!-- <div class="form-check-inline">
+									<label class="form-check-label">
+									  <input type="radio" class="form-check-input" id="windChart" name="optradio" checked>
+									 <span class="custom-radio"></span> 
+									  Wind chart
+									</label>
+								</div>
+								<div class="form-check-inline">
+									<label class="form-check-label">
+									  <input type="radio" class="form-check-input" id="waveChart" name="optradio">
+									  <span class="custom-radio"></span> 
+									  Wave chart
+									</label>
+								</div> -->
+								<div class="col-12">
+									<div  class="rounded" id="container" style="width: 1240px; height: 460px;align-items: center;justify-content: center;"></div>
+									<div  class="rounded" id="container2" style="width: 1240px; height: 460px;align-items: center;justify-content: center;"></div>
+								</div>
+							</div>
+						</section>	
+					</div>	
+				</div>
+			</div>
+		</div>
+
+		<!-- Cynoptic Charts -->
+		<div class="container-fluid" style="margin-bottom: 5%;">
+			<section>
+				<div class="row">
+					<div class="col-12">
+						<div class="cynoptic">Cynoptic Chart</div>
+						<div class="cynoptic-image">
+							<img src="{% static 'cynoptic/IMG001.png' %}">
+						</div>	
+						<div class="cynoptic-parameter">
+							<div class="cynoptic-parameter-bg custom-1">
+								<img class="cynoptic-parameter-svg"src="{% static 'svg/Cynoptic5.svg' %}"style="margin-top: 10px;">
+								<span style="margin-left: 15px;">Surface(10 meter)</span>
+							</div>
+							<div class="cynoptic-parameter-bg custom-2">
+								<img class="cynoptic-parameter-svg"src="{% static 'svg/Cynoptic2.svg' %}"style="height: 50px;rotate:45deg;width: 40px;margin-top: 4px;">
+								<span style="  margin-left: 20px;">Sea Level pressure[hPa]</span>
+							</div>
+							<div class="cynoptic-parameter-bg custom-3">
+								<img class="cynoptic-parameter-svg"src="{% static 'svg/Cynoptic1.svg' %}" style="rotate: -90deg;height: 60px;margin-top: -5px;">
+								<span style="margin-left: 10px;">Wind Barbs[knots]</span>
+							</div>
+						</div>	
+					</div>
+
+				</div>
+			</section>
+		</div>
+		<!-- footer -->
+		<div class="container-fluid" style="overflow: hidden;">
+			<section>
+				<div class="row">
+					<div class="footer-bg col-12"> 
+						<div class="row">
+							<div class="col-md-5">
+								<div class="footer-logo-bg">
+									<div class="col-12" style="display: flex; align-items: center;justify-content: center;margin-bottom: 20px;">
+										<img src="{% static 'infosvg/Logo.svg' %}" class="center"  alt="logo" style="width: 180px; height: auto;">
+									</div>
+									<div class="col-12">
+										<p style="text-align: center;font-size: 20px; color: #2D4793;font-weight: bold;">
+											The first specialized 
+											provider of Met-Ocean
+											Forecast-Hindcast System
+										</p>
+
+									</div>
+								</div>
+							</div>
+							<div class="col-md-5" style="margin-top: 70px;">
+								<div class="footer-txt-font" style="color: #7DA0FA;">Contact Us:</div>
+									<p style="color: #fff;margin-bottom: 10%;font-size: 20px;">
+										Tehran, Kargar Shomali St., Shahid Farshi Moghadam St., 
+										Tehran University Science and Technology Park, 
+										Building No. 2, Unit 121 Eastern.
+										Tel: +98 21 8609 33 96
+										Email: oceansresearchco@gmail.com
+									</p>
+								<!-- <div class="col-12">	 -->
+									<!-- <div clspanass="row"> -->
+										<span class=" footer-txt-font"  style="color: #7978E9; margin-right: 20px;">Follow Us:</span>
+										<span ><img class="img-fluid" src="{% static 'svg/Instagram1.svg' %}" style="width: 45px; height: auto;margin-right: 5px;"></span>
+										<span ><img class="img-fluid" src="{% static 'svg/Telegram.svg' %}" style="width: 40px; height: auto;margin-right: 10px;"></span>
+										<span ><img class="img-fluid" src="{% static 'svg/linkedin1.svg' %}" style="width: 40px; height: auto;margin-right: 10px;"></span>
+									<!-- </div> -->
+								<!-- </div>	 -->
+							</div>
+							<div class="col-md-2">
+								<div ><img class="img-fluid atsignsvgfooter" src="{% static 'infosvg/Arroba.svg' %}"></div>
+								<div ><img class="img-fluid internetsvgfooter" src="{% static 'infosvg/internet.svg' %}"></div>
+								<div ><img class="img-fluid locationsvgfooter" src="{% static 'infosvg/Location.svg' %}" ></div>
+								<div ><img class="img-fluid phonesvgfooter" src="{% static 'infosvg/Phone-Call.svg' %}" ></div>
+								<div ><img class="img-fluid websitesvgfooter" src="{% static 'infosvg/website.svg' %}" ></div>
+								<div ><img class="img-fluid chatsvgfooter" src="{% static 'infosvg/chat.svg' %}" ></div>
+
+
+							</div>
+						</div>	
+					</div>
+				</div>	
+			</section>
+			
+		</div>
+		
+
+
+		
+		<script src="{% static 'js/jquery-3.7.0.min.js' %}"></script>     
+		<script src="{% static 'table/js/bootstrap-table.min.js' %}"></script> 
+		<script src="{% static 'js/bootstrap.js' %}"></script> 
+		<script src="{% static 'table/js/demo/demo.js' %}"></script> 
+		<script src="{% static 'table/js/demo/gsdk-switch.js' %}"></script> 
+		<script src="{% static 'table/js/demo/jquery.sharrre.js' %}"></script> 
+
+		<script src="{% static 'highcharts/highcharts.js' %}"></script> 
+		<!-- <script src="https://code.highcharts.com/modules/datagrouping.js"></script> -->
+		<script src="{% static 'highcharts/windbarb.js' %}"></script>
+		<!-- <script src="https://code.highcharts.com/modules/exporting.js"></script>
+		<script src="https://code.highcharts.com/modules/export-data.js"></script>
+		<script src="https://code.highcharts.com/modules/accessibility.js"></script> -->
+		<script src="{% static 'highcharts/windchart.js' %}"></script> 
+		<script src="{% static 'highcharts/wavechart.js' %}"></script> 
+		<script src="{% static 'highcharts/showchart.js' %}"></script> 
+
+
+		<script src="{% static 'js/Table.js' %}"></script> 
+		
+		<!-- scroll BTN for imagery -->
+	   <script src="{% static 'js/leftrightBTN.js' %}"></script>
+
+	</body>
+</html>
+

@@ -1,0 +1,334 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<!-- bootstrap css -->
+		<link rel="stylesheet" href="{% static 'css/bootstrap.css' %}"/>
+		<link rel="stylesheet" href="{% static 'css/main.css' %}"/>
+		<!-- Poppins font -->
+		<link href='https://fonts.googleapis.com/css?family=Poppins' rel='stylesheet'>
+		<!-- Days font -->
+		<link href='https://fonts.googleapis.com/css2?family=Days+One' rel='stylesheet'>
+		
+		{% block extra_css %}{% endblock %}
+	
+
+	</head>
+	<body>
+		<!-- header -->
+		<div class="bootstrap4 container-fluid">
+			<section style="margin-bottom: 17%;">
+				<div class="row">
+					<div class="header-bg col-12"> 
+					<div class="row">
+						<div class="col-md-8">
+							<img src="{% static 'svg/Logo-Roshan.svg' %}" style="height: auto;width: 10%; margin-top: 2%;margin-left: 5%;">
+						</div>
+						<div class="col-md-6" style="margin: auto;">
+							<p class="text-light" style="font-size: 60px;margin-bottom: -10px;">Wind and Wave forecast</p>
+							<span class="text-light" style="font-size: 30px;">for Location: </span>	
+							<span style="color:#7DA0FA;font-size: 30px;font-weight: bold;">BUSHEHR</span>
+							<div style="color:#ADBBD5;margin-top: 20px;">
+								<li>Lat: 28 ° 57.600' N &nbsp;&nbsp;Lon: 50° 44.280' E &nbsp;&nbsp;Northing: 3203582 m N  &nbsp;&nbsp;Easting: 474471 m E</li>
+								<li>Forecast start date: 0030Z16-Jan-2023  Forecast end date: 0030Z21-jan-2023</li>
+								<li>Forecast window: 5 days</li>
+								<li>From <span style="font-weight: bold;color: #fff;">Monday 00:30 IRDT </span>to <span style="font-weight: bold;color: #fff;">Monday 12:30 IRDT</span> &nbsp;&nbsp; UTM Zone: 39 R </li>
+							</div>
+						</div>
+						<div class="col-12" style="display: flex;align-items: center;justify-content: center;">
+							<img class="persian-gulf-svg img-fluid"src="{% static 'svg/PersianGulf.svg' %}"> 
+							<a href="#" class="intro-banner-vdo-play-btn pinkBg" target="_blank">
+								<i class="glyphicon glyphicon-play whiteText" aria-hidden="true"></i>
+								<span class="ripple pinkBg"></span>
+								<span class="ripple pinkBg"></span>
+								<span class="ripple pinkBg"></span>
+							</a>
+						</div>
+					</div>	
+				</div>		
+			</section>
+		</div>	
+		<!-- Squall -->
+		<div class="container-fluid">
+			<div class="row">
+				<section>
+					<div class="col-md-6" style="margin-bottom: 10px;">
+						<!-- <img src="{% static 'svg/circle-warning.svg' %}" style="height: 50px;width: auto;"> -->
+						<div class="row">
+							<img src="{% static 'svg/circle-warning.svg' %}" style="height: 50px;width: auto;margin-left: 50px;">
+							<span style="font-size: 45px;margin-left: 30px; color:#FC5100;font-weight: bold">Orange&nbsp;</span>
+							<span style="font-size: 45px;font-weight: bold">Condition Squall</span>
+						</div>
+					</div>
+					<div class="col-12 squall-bgcolor">
+						<div class="row">
+							<div class="col-md-6" style="display: flex;align-items: center;justify-content: center;">
+								<p class="text-light" style="font-size: 30px;text-align: justify;margin-left: 20px;">
+									<span>On &nbsp; April &nbsp; 17th &nbsp;2024, &nbsp;we &nbsp;will &nbsp;experience&nbsp; an unexpected storm &nbsp;in&nbsp; the </span><span style="font-weight: bold;">&nbsp; Bushehr&nbsp; </span> area &nbsp;of &nbsp;the Persian Gulf. 
+									The maximum wind speed (temporary) may exceed 20 and 24 knots at the elevations of 10m and 50m above the water surface, respectively between 16:00 to 19:00 Local time.
+								</p>
+							</div>
+							<div class="col-md-6">
+								<div class="bg-white rounded squall-pic-bg">
+									<img class="rounded squall-pic img-fluid" src="{% static 'squall/squall_pic.jpg' %}">
+								</div>
+								<div class="quick-squall-txt">		
+									<div class="squall-information  text-light" style="width: 500px;height: auto;margin-bottom: 10px;">
+										<div class="row">
+											<img src="{% static 'svg/calendar2.svg' %}" style="height: 35px;width: auto;margin-right: 10px;">
+											<p style="text-align: center;">Friday 04/17/2024</p>
+										</div>
+									</div>
+									<div class="squall-information  text-light" style="width: 500px;height: auto;margin-bottom: 20px;">
+										<div class="row" style="display: flex; align-items: center;">
+											<img src="{% static 'svg/clock-199.svg' %}" style="height: 30px;width: auto; margin-right: 10px;">
+											<p style="margin: 0;"> 16:00 to 19:00 GST</p>
+										</div>
+									</div>
+									<div class="squall-information  text-light" style="width: 500px;height: auto;">
+										<div class="row">
+											<img src="{% static 'svg/Warning.svg' %}" style="height: 35px;width: auto; margin-right: 10px;">
+											<p>Wind Gust may exceed 24kts
+												Wave Height up to 1-3ft above forecasted
+											</p>
+										</div>
+									</div>
+								</div>	
+							</div>
+						</div>
+					</div>  
+				</section>
+			</div>	
+		</div>	
+		<!-- Persian Gulf Imagery -->
+		<div class="container-fluid">
+			<section style="margin-bottom: 50px;">
+			
+				<div class="col-12">
+					<div class="row">
+						<div class="col-md-5">
+							<div>
+								<img src="{% static 'persian-gulf/MET8_RGB.jpg' %}" style="width: 100%;height: auto;" class="shadow-box img-fluid">
+							</div>
+						</div>
+						<div class="col-md-7">
+							<div class="row" style="display: flex; justify-content: flex-start;">
+								<div class="col-sm quick-forecast shadow-box" س>
+									<!-- <div class="col-12"> -->
+										<div class="col-12"><img class="imagery-svg"src="{% static 'svg/979797-SVG/wind.svg' %}"style="margin-bottom:10px;margin-top:30px"></div>
+										<div class="col-12" style="font-size: 24px;margin-bottom: 40px;">Max Wind Speed</div>
+										<div class="col-12" style="color: #6B636B ;font-size: 20px;">WS10</div>
+										<div class="col-12" style="color: #7978E9 ; font-size: 40px;">7</div>
+										<div class="col-12" style="color: #818B92  ;font-size: 20px;">kts</div>
+									<!-- </div>	 -->
+								</div>
+								<div class="col-sm quick-forecast shadow-box">
+									<!-- <div class="col-12"> -->
+										<div class="col-12"><img class="imagery-svg"src="{% static 'svg/979797-SVG/wave-height.svg' %}"></div>
+										<div class="col-12" style="font-size: 24px;">Max significant wave height</div>
+										<div class="col-12" style="color: #6B636B ;font-size: 20px;">HS</div>
+										<div class="col-12" style="color: #7978E9 ; font-size: 40px;">1.5</div>
+										<div class="col-12" style="color: #818B92  ;font-size: 20px;">ft</div>
+									<!-- </div> -->
+								</div>
+								<div class="col-sm quick-forecast shadow-box" >
+									<!-- <div class="col-12"> -->
+										<div class="col-12"><img class="imagery-svg"src="{% static 'svg/979797-SVG/sunset.svg' %}"style="margin-top:20px;margin-bottom:5px"></div>
+										<div class="col-12" style="font-size: 24px;margin-bottom: 65px;">sunset</div>
+										<div class="col-12" style="color: #7978E9 ; font-size: 40px;">07:02</div>
+										<div class="col-12" style="color: #818B92  ;font-size: 20px;">IRDT</div>
+									<!-- </div> -->
+								</div>
+								<!-- <div class="quick-forecast shadow-box">
+									<div class="col-12">
+										<div class="col-12"><img class="imagery-svg"src="{% static 'svg/979797-SVG/sunrise.svg' %}"style="margin-top:20px;margin-bottom:15px"></div>
+										<div class="col-12" style="font-size: 24px;margin-bottom: 65px;">sunrise</div>
+										<div class="col-12" style="color: #7978E9 ; font-size: 40px;">17:32</div>
+										<div class="col-12" style="color: #818B92  ;font-size: 20px;">IRDT</div>
+									</div>
+								</div> -->
+								<!-- <div class="quick-forecast shadow-box">
+									<div class="col-12">
+										<div class="col-12"><img class="imagery-vertical-svg"src="{% static 'svg/979797-SVG/maxtemp.svg' %}"style="margin-top:17px;"></div>
+										<div class="col-12" style="font-size: 24px;margin-bottom: 40px;">Max Temperature</div>
+										<div class="col-12" style="color: #6B636B ;font-size: 20px;">T2</div>
+										<div class="col-12" style="color: #7978E9 ; font-size: 40px;">20</div>
+										<div class="col-12" style="color: #818B92  ;font-size: 20px;">°C</div>
+									</div>
+								</div>
+								<div class="quick-forecast shadow-box">
+									<div class="col-12">
+										<div class="col-12"><img class="imagery-vertical-svg"src="{% static 'svg/979797-SVG/mintemp.svg' %}"style="margin-top:17px;"></div>
+										<div class="col-12" style="font-size: 24px;margin-bottom: 40px;">Min Temperature</div>
+										<div class="col-12" style="color: #6B636B ;font-size: 20px;">T2</div>
+										<div class="col-12" style="color: #7978E9 ; font-size: 40px;">19</div>
+										<div class="col-12" style="color: #818B92  ;font-size: 20px;">°C</div>
+									</div>
+								</div> -->
+								<!-- <div class="quick-forecast shadow-box">
+									<div class="col-12">
+										<div class="col-12"><img class="imagery-svg"src="{% static 'svg/979797-SVG/visibility.svg' %}"style="margin-top:20px;"></div>
+										<div class="col-12" style="font-size: 24px;margin-bottom: 40px;">Min Visibility</div>
+										<div class="col-12" style="color: #6B636B ;font-size: 20px;">Vis</div>
+										<div class="col-12" style="color: #7978E9 ; font-size: 40px;">10</div>
+										<div class="col-12" style="color: #818B92  ;font-size: 20px;">km</div>
+									</div>
+								</div>
+								<div class="quick-forecast shadow-box">
+									<div class="col-12">
+										<div class="col-12"><img class="imagery-svg"src="{% static 'svg/979797-SVG/wind-gust.svg' %}"style="margin-top:20px;"></div>
+										<div class="col-12" style="font-size: 24px;margin-bottom: 40px;">Wind Gust Warning</div>
+										<div class="col-12" style="color: #6B636B ;font-size: 20px;">wind gust over</div>
+										<div class="col-12" style="color: #7978E9 ; font-size: 40px;">25</div>
+										<div class="col-12" style="color: #818B92  ;font-size: 20px;">kts</div>
+									</div> 
+								</div>-->
+							</div>	
+							<div>
+								<p style="font-size: 50px;color: #33359E;font-weight: bold;margin-bottom: 0.5px;">REAL-TIME imagery</p>
+								<p style="font-size: 30px;color: #33359E;">Middle East</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+		</div>	
+		<!-- Table -->
+		 
+		<div class="container-fluid">
+			<div class="col-12">
+				<!-- <iframe src="{% url 'table' %}" width="100%" height="500px"></iframe> -->
+				{% block table_body %}
+				{% endblock %}
+			</div>
+		</div>
+
+		<!-- chart -->
+		<div class="container-fluid">
+			<section>
+				<div class="row">
+					<div class="col-12 chart-bg">
+						<div class="row">
+							<div class="col-md-3">
+								<div>
+									<div class="wind-wave-txt">Wind Speed</div>
+									<div class="latlon-bg">
+										<span>Latitude&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+										<span style="color: #000;">28.9600</span>
+									</div>
+									<div class="latlon-bg">
+										<span>Longitude&nbsp;&nbsp;&nbsp;</span>
+										<span style="color: #000;">28.9600</span>
+									</div>
+								</div>	
+							</div>
+							<div class="col-md-9">
+								<!-- <div>{{jsondata}}</div> -->
+								<div  id="chartdiv" style="width: 100%; height: 400px; background-color: #fff;display: flex; align-items: center;justify-content: center;margin-top: 70px;"></div>
+							</div>
+
+						</div>
+					</div>
+				</div>
+			</section>
+		</div>
+		<!-- Cynoptic Charts -->
+		<div class="container-fluid">
+			<section style="margin-bottom: 50px;">
+				<div class="row">
+					<div class="col-12">
+						<div class="cynoptic">Cynoptic Chart</div>
+						<div class="cynoptic-image">
+							<img src="{% static 'cynoptic/IMG001.png' %}">
+						</div>	
+						<div class="cynoptic-parameter">
+							<div class="cynoptic-parameter-bg custom-1">
+								<img class="cynoptic-parameter-svg"src="{% static 'svg/Cynoptic5.svg' %}"style="margin-top: 10px;">
+								<span style="margin-left: 15px;">Surface(10 meter)</span>
+							</div>
+							<div class="cynoptic-parameter-bg custom-2">
+								<img class="cynoptic-parameter-svg"src="{% static 'svg/Cynoptic2.svg' %}"style="height: 50px;rotate:45deg;width: 40px;margin-top: 4px;">
+								<span style="  margin-left: 20px;">Sea Level pressure[hPa]</span>
+							</div>
+							<div class="cynoptic-parameter-bg custom-3">
+								<img class="cynoptic-parameter-svg"src="{% static 'svg/Cynoptic1.svg' %}" style="rotate: -90deg;height: 60px;margin-top: -5px;">
+								<span style="margin-left: 10px;">Wind Barbs[knots]</span>
+							</div>
+						</div>	
+					</div>
+
+				</div>
+			</section>
+		</div>
+		<!-- footer -->
+		<div class="container-fluid">
+			<section>
+				<div class="row">
+					<div class="footer-bg col-12"> 
+						<div class="row">
+							<div class="col-md-5">
+								<div class="footer-logo-bg">
+									<div class="col-12" style="display: flex; align-items: center;justify-content: center;margin-bottom: 20px;">
+										<img src="{% static 'svg/Logo-ZharfDraya.svg' %}" class="center"  alt="logo" style="width: 180px; height: auto;">
+									</div>
+									<div class="col-12">
+										<p style="text-align: center;font-size: 20px; color: #33359E;font-weight: bold;">
+											The first specialized 
+											provider of Met-Ocean
+											Forecast-Hindcast System
+										</p>
+
+									</div>
+								</div>
+							</div>
+							<div class="col-md-7" style="margin-top: 70px;">
+								<div class="footer-txt-font" style="color: #7DA0FA;">Contact Us:</div>
+									<p style="color: #fff;margin-bottom: 10%;font-size: 20px;">
+										Tehran, Kargar Shomali St., Shahid Farshi Moghadam St., 
+										Tehran University Science and Technology Park, 
+										Building No. 2, Unit 121 Eastern.
+										Tel: +98 21 8609 33 96
+										Email: oceansresearchco@gmail.com
+									</p>
+								<!-- <div class="col-12">	 -->
+									<!-- <div clspanass="row"> -->
+										<span class=" footer-txt-font"  style="color: #7978E9; margin-right: 20px;">Follow Us:</span>
+										<span ><img class="img-fluid" src="{% static 'svg/Instagram1.svg' %}" style="width: 45px; height: auto;margin-right: 5px;"></span>
+										<span ><img class="img-fluid" src="{% static 'svg/Telegram.svg' %}" style="width: 40px; height: auto;margin-right: 10px;"></span>
+										<span ><img class="img-fluid" src="{% static 'svg/linkedin1.svg' %}" style="width: 40px; height: auto;margin-right: 10px;"></span>
+									<!-- </div> -->
+								<!-- </div>	 -->
+							</div>
+						</div>	
+					</div>
+				</div>	
+			</section>
+			
+		</div>
+		
+
+
+		
+		<script src="{% static 'js/jquery-3.7.0.min.js' %}"></script> 
+		<script src="{% static 'js/bootstrap.js' %}"></script> 
+		<script src="{% static 'amchart/Animated.js' %}"></script> 
+		<script src="{% static 'amchart/de_DE.js' %}"></script> 
+		<script src="{% static 'amchart/germanyLow.js' %}"></script> 
+		<script src="{% static 'amchart/index.js' %}"></script> 
+		<script src="{% static 'amchart/notosans-sc.js' %}"></script> 
+		<script src="{% static 'amchart/xy.js' %}"></script> 
+		<!-- <script id="data-script" type="application/json">{{ data|safe }}</script> -->
+		<script src="{% static 'amchart/leanireamchart.js' %}"></script> 
+		<script src="{% static 'table/js/demo/demo.js' %}"></script> 
+		<script src="{% static 'table/js/demo/gsdk-switch.js' %}"></script> 
+		<script src="{% static 'table/js/demo/jquery.sharrre.js' %}"></script> 
+
+		<!-- ################## -->
+		{% block table_js %} {% endblock %}
+
+		<!-- ######################### -->
+		
+	</body>
+</html>
